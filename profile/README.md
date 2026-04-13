@@ -7,7 +7,7 @@ pipx install vectimus
 vectimus init
 ```
 
-Two commands. 78 policies. Your agents governed before they execute.
+Two commands. Your agents governed before they execute.
 
 ---
 
@@ -16,7 +16,7 @@ Two commands. 78 policies. Your agents governed before they execute.
 | | |
 |---|---|
 | **[vectimus](https://github.com/vectimus/vectimus)** | The core policy engine. Persistent daemon evaluates Cedar policies in under 10ms with zero telemetry. Works with Claude Code, Cursor, GitHub Copilot, Gemini CLI, LangGraph, Google ADK and the Claude Agent SDK. Apache 2.0. |
-| **[policies](https://github.com/vectimus/policies)** | 78 Cedar rules across 11 policy packs: destructive ops, secrets, supply chain, infrastructure, code execution, data exfiltration, file integrity, database, git safety, MCP safety and agent governance. Every rule traces to a real incident and maps to OWASP, NIST, SOC 2 and ISO 27001 controls. |
+| **[policies](https://github.com/vectimus/policies)** | Cedar rules across 11 policy packs: destructive ops, secrets, supply chain, infrastructure, code execution, data exfiltration, file integrity, database, git safety, MCP safety and agent governance. Every rule traces to a real incident and maps to OWASP, NIST, SOC 2 and ISO 27001 controls. |
 | **[sentinel](https://github.com/vectimus/sentinel)** | Autonomous threat-to-policy pipeline. Three AI agents scan the agentic AI threat landscape daily, draft Cedar policies, prove them against reconstructed attacks in a sandbox, then open PRs for human review. Sentinel's own tool calls are governed by Vectimus. |
 
 ---
